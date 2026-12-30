@@ -1,0 +1,22 @@
+[
+ {
+  "text": "The dog ran to the park. It was a sunny day, and the dog was happy! Sam threw the ball. The dog ran after it.",
+  "score": -1.7296802788958336
+ },
+ {
+  "text": "The second law of thermodynamics states that the entropy of an isolated system never decreases. Consequently, no heat engine operating between two reservoirs can be more efficient than a reversible engine.",
+  "score": 1.6452772546385415
+ },
+ {
+  "text": "Kirchhoff\u2019s current law says that the sum of the currents entering a node equals the sum leaving it. We don't need to know what\u2019s inside each element, e.g. a resistor, capacitor, or source.",
+  "score": 1.2114625693435008
+ },
+ {
+  "text": "A beam in bending carries tension on one side and compression on the other; between them lies the neutral axis, where the stress is zero. The bending stress grows linearly with the distance from this axis, and is greatest at the outer fibres.",
+  "score": 1.4654767375858384
+ },
+ {
+  "text": "Notwithstanding considerable methodological heterogeneity, contemporary epistemological scholarship interrogates presuppositions underlying institutional legitimacy, thereby problematising inherited distinctions between description and prescription",
+  "score": 5.575122054763307
+ }
+]

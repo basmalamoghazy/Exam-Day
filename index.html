@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <script>
+      // Before the first paint: the saved choice, or else the device's setting. See src/lib/theme.ts.
+      try { var theme = localStorage.getItem("examday-theme"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      if (theme === "dark") document.querySelector('meta[name="theme-color"]').content = "#121213";
+    </script>
+    <meta name="description" content="Upload your chapters. The AI finds the hard ones and plans your study week around them." />
+    <link rel="icon" href="./icon.svg" />
+    <title>Exam Day</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
