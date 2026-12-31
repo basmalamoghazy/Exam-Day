@@ -4,7 +4,7 @@
 
 A transformer fine-tuned for this project scores each chapter's difficulty. It is compressed to 23 MB and runs in the browser, so PDFs never leave the student's device.
 
-**[Open the app](https://basmalamoghazy.github.io/Exam-Day/)** · [The machine learning](ml/README.md) · [Setup guide](docs/SETUP.md)
+**[Open the app](https://exam-day.basmalamoghazy23.workers.dev/)** · [The machine learning](ml/README.md) · [Setup guide](docs/SETUP.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/week-dark.png">
